@@ -1,4 +1,4 @@
-# ScamLens Security Suite
+# Breach Trace Security Suite
 
 A portfolio-grade cybersecurity platform for breach exposure, password risk, and phishing analysis.
 
